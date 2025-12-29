@@ -1,4 +1,7 @@
 ## Hi there 👋
+My name is Pooja, and I am currently pursuing a Bachelor’s degree in Computer Science.
+
+💻I am interested in software and web development
 
 <!--
 **poojaahhh/poojaahhh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
